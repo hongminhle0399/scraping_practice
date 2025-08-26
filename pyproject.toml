@@ -1,0 +1,16 @@
+[project]
+name = "scraping-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastfeedparser>=0.4.3",
+    "lxml>=6.0.1",
+    "lxml-html-clean>=0.4.2",
+    "newspaper4k>=0.9.3.1",
+    "nltk>=3.9.1",
+    "seaborn>=0.13.2",
+    "selenium>=4.35.0",
+    "wordcloud>=1.9.4",
+]
